@@ -1,0 +1,18 @@
+{
+  "nodes": {
+    "model_path_mapper": {
+      "title": "Mapeador de Rutas de Modelos",
+      "description": "Escanea carpetas locales de ComfyUI, sincroniza HF_HOME y actualiza workspace/local_files.json sin descargas duplicadas."
+    }
+  },
+  "ports": {
+    "Mapping Summary": "Resumen de Mapeo"
+  },
+  "params": {
+    "ComfyUI / Local Models Dir": "Carpeta de Modelos ComfyUI / Local",
+    "Hugging Face Cache ($HF_HOME)": "Caché de Hugging Face ($HF_HOME)",
+    "Target Family": "Familia de Modelos",
+    "Auto-Write local_files.json": "Escribir local_files.json Automáticamente",
+    "Symlink workspace/models": "Enlace Simbólico en workspace/models"
+  }
+}

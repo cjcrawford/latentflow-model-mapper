@@ -1,0 +1,22 @@
+[project]
+name = "latentflow-model-mapper"
+version = "0.2.0"
+description = "Model Mapper for LatentFlow: maps ComfyUI / local model checkpoints into workspace/local_files.json, links workspace/models, and syncs HF_HOME, with a top bar UI, REST API, workflow node and assistant tools."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+# No packages beyond what LatentFlow itself installs (fastapi, pydantic, huggingface_hub).
+# Mirrors requirements.txt. LatentFlow reports this list in Settings -> Plugins and never installs it.
+dependencies = []
+
+[tool.latentflow]
+# Plugin API major this module targets. A LatentFlow with a different major (or an older minor)
+# marks the module "incompatible" and runs none of its code.
+api_version = "1.0"
+# The plugin contract has no release number of its own yet: it was developed on top of
+# LatentFlow 1.0.22. This excludes older versions; see "Requirements" in README.md.
+requires_latentflow = ">=1.0.22"
+
+# Lets a bare `pytest` in this folder find the tests. See "Running the tests" in README.md.
+[tool.pytest.ini_options]
+testpaths = ["tests"]

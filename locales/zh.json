@@ -1,0 +1,18 @@
+{
+  "nodes": {
+    "model_path_mapper": {
+      "title": "模型路径映射器",
+      "description": "扫描本地 ComfyUI 模型目录，同步 HF_HOME 并生成 workspace/local_files.json，避免重复下载。"
+    }
+  },
+  "ports": {
+    "Mapping Summary": "映射摘要"
+  },
+  "params": {
+    "ComfyUI / Local Models Dir": "ComfyUI / 本地模型目录",
+    "Hugging Face Cache ($HF_HOME)": "Hugging Face 缓存目录 ($HF_HOME)",
+    "Target Family": "目标模型家族",
+    "Auto-Write local_files.json": "自动写入 local_files.json",
+    "Symlink workspace/models": "软链接 workspace/models"
+  }
+}

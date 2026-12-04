@@ -1,0 +1,18 @@
+{
+  "nodes": {
+    "model_path_mapper": {
+      "title": "Mapeador de Modelos",
+      "description": "Analisa pastas locais do ComfyUI, sincroniza HF_HOME e gera workspace/local_files.json sem downloads duplicados."
+    }
+  },
+  "ports": {
+    "Mapping Summary": "Resumo do Mapeamento"
+  },
+  "params": {
+    "ComfyUI / Local Models Dir": "Pasta de Modelos ComfyUI / Local",
+    "Hugging Face Cache ($HF_HOME)": "Cache Hugging Face ($HF_HOME)",
+    "Target Family": "Família de Modelos",
+    "Auto-Write local_files.json": "Gravar local_files.json Automaticamente",
+    "Symlink workspace/models": "Criar Link Simbólico em workspace/models"
+  }
+}

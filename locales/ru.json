@@ -1,0 +1,18 @@
+{
+  "nodes": {
+    "model_path_mapper": {
+      "title": "Сопоставление путей моделей",
+      "description": "Сканирует папку моделей ComfyUI, синхронизирует HF_HOME и заполняет workspace/local_files.json без повторной загрузки."
+    }
+  },
+  "ports": {
+    "Mapping Summary": "Сводка сопоставления"
+  },
+  "params": {
+    "ComfyUI / Local Models Dir": "Папка моделей ComfyUI / локальная",
+    "Hugging Face Cache ($HF_HOME)": "Кэш Hugging Face ($HF_HOME)",
+    "Target Family": "Семейство моделей",
+    "Auto-Write local_files.json": "Автозапись local_files.json",
+    "Symlink workspace/models": "Симлинк workspace/models"
+  }
+}
